@@ -40,7 +40,7 @@ On a Mac, use <kbd>⌘</kbd> wherever this handbook says <kbd>Ctrl</kbd>.
 | Delete | **Delete**, or the <kbd>Delete</kbd> key. |
 | Undo and redo | <kbd>Ctrl</kbd> + <kbd>Z</kbd> and <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd>. |
 
-The **?** button at the top of the app (**Tips** in the **⋯** menu on a phone) lists the main shortcuts.
+The **?** button at the top of the app, **Tips & shortcuts** (**Tips** in the **⋯** menu on a phone), lists the main shortcuts and links back to this handbook.
 
 ## Set the size of the quilt
 
