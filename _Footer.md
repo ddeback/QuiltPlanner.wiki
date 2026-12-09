@@ -1,0 +1,1 @@
+This handbook describes Quilt Designer 0.4.1. Amounts in the cutting guide are estimates that round up: check them before you cut. · [What changed in each version](https://github.com/ddeback/QuiltPlanner/blob/main/CHANGELOG.md)
