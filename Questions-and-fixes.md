@@ -17,6 +17,9 @@ Yes, by carrying a quilt file between them. The two copies do not update each ot
 **I cannot move anything.**
 The layout is locked. Click the lock at the bottom of the canvas (at the right on a phone), or press <kbd>L</kbd>.
 
+**Undo stops with *The layout is locked*.**
+While the layout is locked, undo and redo still bring back fabrics and print changes, but they stop at a step that would move, add, delete or reshape a piece. Unlock the layout to undo past it.
+
 **Why won't this piece move on its own?**
 It is part of a linked block, made with **Repeat as a block**. A click selects the whole block, and dragging moves the whole block. Click the piece again to select it alone. Then a move, turn, mirror, new **Size** or delete changes that piece in every block, not in this one only. To change one block on its own, select it and click **Unlink** in the **Block** section on the right. See [Repeat a block](https://github.com/ddeback/QuiltPlanner/wiki/Lay-out-your-quilt#repeat-a-block).
 

@@ -49,3 +49,5 @@ A fabric chosen there changes one block only, and the blocks stay linked. The ne
 ## Undo
 
 Undo covers fabrics as well as pieces. A fabric you added, edited or deleted comes back, photo included.
+
+While the layout is locked, undo stops at a step that would move, add, delete or reshape a piece, and says the layout is locked. Fabric and print changes before it still undo.

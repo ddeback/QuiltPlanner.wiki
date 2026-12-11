@@ -33,7 +33,7 @@ The words Quilt Designer uses, in plain terms. Words in the app come first; fabr
 | Word | What it means |
 |---|---|
 | **Block** | A rectangle of pieces repeated across a quilt, such as one Nine Patch. |
-| **Linked block** | A block laid many times from one drawing: a fabric chosen for a piece of one changes that piece in all. Unlink a block to change it on its own. See [Repeat a block](https://github.com/ddeback/QuiltPlanner/wiki/Lay-out-your-quilt#repeat-a-block). |
+| **Linked block** | A block laid many times from one drawing: a change to a piece of one (its fabric, place, turn, size, or deleting it) changes that piece in all. Unlink a block to change it on its own. See [Repeat a block](https://github.com/ddeback/QuiltPlanner/wiki/Lay-out-your-quilt#repeat-a-block). |
 | **On point** | Blocks turned so their corners point up, down and to the sides, with setting triangles filling the edges. See [Set blocks on point](https://github.com/ddeback/QuiltPlanner/wiki/Lay-out-your-quilt#set-blocks-on-point). |
 | **Setting triangle** | A triangle that fills the edge of an on-point quilt. The side ones are cut from a square twice on the diagonal, the corner ones once, so the straight grain lies along the quilt's edge. See [Setting triangles](https://github.com/ddeback/QuiltPlanner/wiki/Read-the-cutting-guide#setting-triangles). |
 | **Sashing** | Strips of fabric between blocks. |

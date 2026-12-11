@@ -52,12 +52,12 @@ Many quilts are one block sewn again and again. Draw the block once and the app 
 
 1. Draw one block. For a Nine Patch, place nine 3″ squares in three rows of three.
 2. Select all its pieces: drag across them, or press <kbd>Ctrl</kbd> + <kbd>A</kbd> if they are all the quilt holds.
-3. The **Block** section on the right says *Repeat these pieces across the quilt as linked blocks: a fabric changed in one block changes in all.* Click **Repeat as a block**.
+3. The **Block** section on the right says *Repeat these pieces across the quilt as linked blocks: a change to a piece in one block changes it in all.* Click **Repeat as a block**.
 4. Type the number of **Blocks across** and **Blocks down**. The line under the boxes says what you will get, such as *12 blocks, each 9″ × 9″. The quilt becomes 27″ × 36″.*
 5. **Block name** starts as *Block 1*. Change it if you like.
 6. **Setting** and **Layout** both start as **Straight**. Choose others if you like (see [Choose a layout](#choose-a-layout) and [Set blocks on point](#set-blocks-on-point) below), then click **Repeat**.
 
-<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/repeat-dialog.png" width="380" alt="The Repeat as a block box: Blocks across 3, Blocks down 4, Block name Block 1, Setting Straight, Layout Straight. The line under them reads: 12 blocks, each 9″ × 9″. The quilt becomes 27″ × 36″. A note says the selected pieces become the first block, the others are laid to its right and below it, and Unlink changes one block on its own."></p>
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/repeat-dialog.png" width="380" alt="The Repeat as a block box: Blocks across 3, Blocks down 4, Block name Block 1, Setting Straight, Layout Straight. The line under them reads: 12 blocks, each 9″ × 9″. The quilt becomes 27″ × 36″. A note says the selected pieces become the first block and the others are laid to its right and below it; a second says a change to a piece in one block changes it in all, and Unlink changes one block on its own."></p>
 
 The block you drew is the first one, and the others are laid to its right and below it. If the block was the whole quilt, it moves to the top left corner and the quilt becomes the size of the blocks. Otherwise the quilt grows as far as the blocks need, and never shrinks.
 
@@ -95,7 +95,7 @@ On point, every block is turned so its corners point up, down and to the sides, 
 4. Under **Setting**, choose **On point**. **Layout** and **Plain block fabric** are hidden, and **Setting triangle fabric** shows. It starts at *Choose later*; choose the fabric for the setting triangles.
 5. Click **Repeat**.
 
-<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/repeat-on-point-dialog.png" width="380" alt="The Repeat as a block box: Blocks across 3, Blocks down 3, Block name Block 1, Setting On point, Setting triangle fabric Sage. The line reads: 13 blocks set on point, each 6″ × 6″, with 8 side and 4 corner setting triangles. The quilt becomes about 25½″ × 25½″. A note under it says the quilt's sides are not whole inches and the guide cuts most setting triangles a little large."></p>
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/repeat-on-point-dialog.png" width="380" alt="The Repeat as a block box: Blocks across 3, Blocks down 3, Block name Block 1, Setting On point, Setting triangle fabric Sage. The line reads: 13 blocks set on point, each 6″ × 6″, with 8 side and 4 corner setting triangles. The quilt becomes about 25½″ × 25½″. A note under it says the blocks are set on point with setting triangles round the edge, the quilt's sides are not whole inches and the guide cuts most setting triangles a little large."></p>
 
 The picture above is a 6″ Nine Patch, 3 across and 3 down. The line says *13 blocks set on point, each 6″ × 6″, with 8 side and 4 corner setting triangles. The quilt becomes about 25½″ × 25½″.*
 
@@ -126,7 +126,7 @@ Dragging across empty space takes every block it touches, whole.
 
 <p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/block-section.png" width="289" alt="The Block section of the panel on the right: Block 1 · 1 of 12 linked blocks. A fabric chosen here changes in all 12. Under it are the buttons Select all 12 and Unlink."></p>
 
-The **Block** section says what you have selected. With one piece selected it reads *One piece of Block 1, linked in 12 blocks. A fabric chosen here changes this piece in all 12.*
+The **Block** section says what you have selected. With one piece selected it reads *One piece of Block 1, linked in 12 blocks. A change to it here (fabric, move, turn, mirror, size or delete) changes it in all 12.*
 
 ### Choose a fabric for every block at once
 
