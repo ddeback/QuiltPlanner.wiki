@@ -1,10 +1,16 @@
-Step 5 of 5 in your first quilt. You will put the cutting guide on paper and keep a copy of the quilt.
+Step 5 of 5 in your first quilt. You will put the cutting guide and any templates on paper, and keep a copy of the quilt.
 
 ## Print the cutting guide
 
-<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/printed-guide.png" width="880" alt="The top of a printed cutting guide: the quilt&#x27;s name and size, a picture of the quilt with its key, and the table of amounts with blank Have and Buy boxes."></p>
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/printed-guide.png" width="880" alt="The top of a printed cutting guide: the quilt&#x27;s name and size, a picture of the quilt with its key, and the table of amounts with its Have and Buy columns."></p>
 
-In the cutting guide, click **Print**. The paper copy has the picture of the quilt, the key, the amounts and every row, with a box to tick beside each row and blank **Have** and **Buy** boxes to fill in before you shop.
+In the cutting guide, click **Print**. The paper copy has the picture of the quilt, the key, the amounts and every row, with a tick box beside each row (rows you ticked print ticked), the **Have** and **Buy** you typed (an empty box where you typed nothing) and the *To buy* list.
+
+## Print the templates
+
+A quilt with hexagons, curves, quarter diamonds or other shapes a ruler cannot cut also needs templates. In the cutting guide, click **Print templates**, beside **Print**. In the print box, leave **Scale** and **Margins** at *Default*, not *Fit to printable area*.
+
+Before you cut, measure the square marked *1″* at the top of each page: it must be 1″ on each side. Then cut each template out on its solid line. [Print templates](https://github.com/ddeback/QuiltPlanner/wiki/The-cutting-guide#print-templates) says what the lines, the arrow and the captions mean.
 
 ## Save the quilt
 

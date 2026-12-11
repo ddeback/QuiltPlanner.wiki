@@ -13,6 +13,7 @@
 **Look it up**
 
 - [[The cutting guide]]
+- [[Sew first]]
 - [[How much fabric to get]]
 - [[Fat quarters and precuts]]
 - [[Shapes]]

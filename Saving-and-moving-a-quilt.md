@@ -38,6 +38,14 @@ Opening a file replaces the quilt that is open, with its shapes and fabrics. The
 
 A quilt or file with a damaged shape or fabric opens repaired, and the app tells you what it changed.
 
+## Linked blocks in an older version
+
+A quilt with [linked blocks](https://github.com/ddeback/QuiltPlanner/wiki/Lay-out-your-quilt#repeat-a-block) opens in a version of Quilt Designer from before linked blocks. It shows every piece, and its cutting guide counts them all. Saved there, the quilt keeps its links.
+
+That older version does not know the blocks are linked, so it lets you change one block's pieces on their own. When you next open the quilt here, a block changed that way is unlinked, and the others stay linked. The notice says how many pieces lost their link, such as *Opened with repairs: 9 pieces unlinked from their blocks* when one square of a Nine Patch was moved. If a piece was duplicated there, only the new piece is unlinked: *1 piece unlinked from its block*.
+
+A fabric chosen there changes one block only, and the blocks stay linked. The next fabric you choose here for that piece changes it in every block again.
+
 ## Undo
 
 Undo covers fabrics as well as pieces. A fabric you added, edited or deleted comes back, photo included.

@@ -1,10 +1,20 @@
-There are three things to put on paper or in a file: the cutting guide, a picture of the quilt, and the quilt itself.
+There are four things to put on paper or in a file: the cutting guide, its templates, a picture of the quilt, and the quilt itself.
 
 ## The cutting guide
 
-Open **Cutting guide** and click **Print**. The page has the picture of the quilt, the key, the amounts and every row.
+Open **Cutting guide** and click **Print**. The page has the picture of the quilt, the key, the amounts and every row. <kbd>Ctrl</kbd>+<kbd>P</kbd> with the guide open prints the guide too.
 
 To keep it as a PDF, choose *Save as PDF* as the printer in your browser's print box.
+
+## Templates
+
+When the quilt has pieces cut with a template, such as hexagons or quarter diamonds, the cutting guide shows **Print templates** beside **Print**. It prints every template at full size, with a 1″ square at the top of each page.
+
+- Print with **Scale** and **Margins** at *Default*, not *Fit to printable area* (in Chrome, under **More settings**).
+- Measure the square before you cut: it must be 1″ on each side. If it is smaller, the page shrank.
+- *Save as PDF* keeps the templates as a file.
+
+[Print templates](https://github.com/ddeback/QuiltPlanner/wiki/The-cutting-guide#print-templates) says what is on the page.
 
 ## A picture of the quilt
 

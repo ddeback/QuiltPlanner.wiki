@@ -21,7 +21,7 @@ Your first quilt in five steps.
 Already quilting? Go straight to the page.
 
 **Cutting**<br>
-[[The cutting guide]] · [Reading a row](https://github.com/ddeback/QuiltPlanner/wiki/Read-the-cutting-guide#reading-a-row) · [Check before you cut](https://github.com/ddeback/QuiltPlanner/wiki/The-cutting-guide#check-before-you-cut)<br>
+[[The cutting guide]] · [Reading a row](https://github.com/ddeback/QuiltPlanner/wiki/Read-the-cutting-guide#reading-a-row) · [Check before you cut](https://github.com/ddeback/QuiltPlanner/wiki/The-cutting-guide#check-before-you-cut) · [[Sew first]] · [Print templates](https://github.com/ddeback/QuiltPlanner/wiki/The-cutting-guide#print-templates)<br>
 [[How much fabric to get]] · [Backing, binding and batting](https://github.com/ddeback/QuiltPlanner/wiki/How-much-fabric-to-get#backing-binding-and-batting) · [[Fat quarters and precuts]]
 
 **Designing**<br>
@@ -34,6 +34,6 @@ Already quilting? Go straight to the page.
 [[Questions and fixes]] · [[Quilting words]]
 
 
-<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/app.png" width="880" alt="Quilt Designer with the Churn Dash sample quilt on the canvas. The shape library is on the left and the Quilt panel on the right."></p>
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/app.png" width="880" alt="Quilt Designer with the Churn Dash sample quilt on the canvas, under a note saying what to do next. The shape library is on the left and the Quilt panel on the right."></p>
 
 All measurements are in inches. The sizes you type are *finished* sizes; the cutting guide adds the seam allowance for you.
