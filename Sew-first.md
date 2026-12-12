@@ -1,6 +1,6 @@
 A triangle cut from a square has an edge cut on the bias, slanting across the weave of the fabric, and that edge stretches as you sew it. Sewing first avoids that: you sew two squares (or a square and a rectangle) together and then cut, so the stretchy edge is sewn before it is cut.
 
-The cutting guide cuts triangles from squares unless you choose otherwise. Choose **Sew first** and it tells you which squares to cut and how to sew them.
+The cutting guide cuts triangles from squares unless you choose otherwise. Choose *Sew first* and it tells you which squares to cut and how to sew them. Your quilt has no triangles? You can skip this page.
 
 ## Choose it
 
@@ -10,20 +10,27 @@ Open the **Cutting guide**. Under **Triangles**, choose one of:
 
 | Choice | What the guide does |
 |---|---|
-| **Cut from squares** | Cuts each triangle from a square. This is where the guide starts. |
-| **Sew first** | Cuts the squares to sew first at their exact size. |
-| **Sew first, trim to size** | Cuts the squares a little bigger, and has you trim each piece after sewing. See [Trim to size](#trim-to-size). |
+| *Cut from squares* | Cuts each triangle from a square. This is where the guide starts. |
+| *Sew first* | Cuts the squares to sew first at their exact size. |
+| *Sew first, trim to size* | Cuts the squares a little bigger, and has you trim each piece after sewing. See [Trim to size](#trim-to-size). |
 
-Under sew first, one more list appears for each kind your quilt has that can be made more than one way:
+With **Triangles** set to *Sew first* or *Sew first, trim to size*, one more list appears for each kind your quilt has that can be made more than one way:
 
 - **Triangle squares:** *Two at a time*, *Eight at a time* or *One at a time*.
 - **Flying geese:** *Four at a time* or *Stitch and flip*.
 
 Hourglass squares and corners sewn on have one way each, so they have no list.
 
-The **Triangles** list shows only when your quilt has triangles cut from squares. Once you have chosen sew first it stays, even if you delete every triangle, so you can set it back.
+The **Triangles** list shows only when your quilt has triangles cut from squares that are not triangles to trim. Once you have chosen sew first it stays, even if you delete every triangle, so you can set it back.
 
 The choice is saved with the quilt. Undo does not change it. Laying a sample quilt keeps it; **New quilt** goes back to *Cut from squares*.
+
+## Which way should I choose?
+
+- **Triangle squares:** *Two at a time* is where the guide starts, and it uses the same squares as cutting the triangles first. *Eight at a time* makes eight from each pair of big squares, so it suits a quilt that needs many triangle squares of the same two fabrics. The last pair can make more than the quilt needs, and the guide says how many are *spare*. *One at a time* takes the most fabric: use it for only a few triangle squares, or when a print must point one way.
+- **Flying geese:** *Four at a time* uses the same squares as cutting the triangles first. *Stitch and flip* makes one goose at a time and usually takes more fabric.
+
+Not sure? Choose one, then look at NEEDED in the table. It changes to match your choice.
 
 ## What the guide sews first
 
@@ -38,15 +45,19 @@ For these, the guide cuts squares and rectangles to sew, not triangles.
 
 ## What changes in the guide
 
-**The rows.** A fabric's triangle rows become rows of squares, each saying what they make and with which fabric:
+### The rows
+
+A fabric's triangle rows become rows of squares, each saying what they make and with which fabric:
 
 <p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sew-first-fabric-b.png" width="880" alt="The Navy section of the Churn Dash cutting guide under Sew first. The first row reads: 18 squares, cut 4⅞″, for 36 triangle squares with A Cream (finish 4″). On the right, Sew first in see Sew first is underlined, to click. Its strip shows the squares whole, with no diagonal lines."></p>
 
 > 18 squares, cut 4⅞″, for 36 triangle squares with A Cream (finish 4″)
 
-The same squares appear in A Cream's section, *with B Navy*. On the right, the row says *sewn first, not cut on the diagonal: see Sew first*. For triangle squares one at a time, stitch and flip and corners it says *sewn first: see Sew first*. On screen, clicking *see Sew first* takes you to the Sew first section. The squares in the strip picture have no diagonal line, because you do not cut them before sewing.
+The same squares appear in A Cream's section, *with B Navy*. On the right, the row says *sewn first, not cut on the diagonal: see Sew first*. For triangle squares one at a time, stitch and flip and corners it says *sewn first: see Sew first*. On screen, clicking *see Sew first* takes you to the *Sew first* section. The squares in the strip picture have no diagonal line, because you do not cut them before sewing.
 
-**The Sew first section.** After the last fabric, a section called **Sew first** gives the steps. It prints with the guide.
+### The Sew first section
+
+After the last fabric, a section called *Sew first* gives the steps. It prints with the guide.
 
 <p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sew-first-section.png" width="880" alt="The Sew first section of the Churn Dash guide: a line saying the fabric amounts are the same as cutting the triangles first, then 36 triangle squares from A Cream and B Navy, two at a time, in four numbered steps, and 18 pairs make 36 triangle squares."></p>
 
@@ -54,9 +65,64 @@ The same squares appear in A Cream's section, *with B Navy*. On the right, the r
 - Then, when some triangles are still cut from squares, a line says how many and why. See [What is still cut first](#what-is-still-cut-first).
 - Then, for each kind of piece, a heading with what you will make, numbered steps, and a last line with how many to sew.
 
+### The panel and the ticks
+
+- **The panel on the right.** Select a piece that is sewn first and the panel says what it is sewn from. See [One piece at a time](https://github.com/ddeback/QuiltPlanner/wiki/Every-part-of-the-cutting-guide#one-piece-at-a-time).
+- **Ticks.** Rows sewn first have their own tick boxes. Ticks on the rows you had while cutting first are kept, and come back when you choose *Cut from squares* again.
+
+## Fabric amounts
+
+The first line of the *Sew first* section says whether sewing first changes how much fabric to get:
+
+> The fabric amounts are the same as cutting the triangles first.
+
+or, for example:
+
+> Sewing first changes these amounts: B Navy ⅞ yd (¾ yd cutting first).
+
+It names only the fabrics that change, with the amount cutting first would need:
+
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sew-first-changed.png" width="880" alt="The Sew first section of the Churn Dash guide with triangle squares eight at a time, trimmed to size. Its first line reads: Sewing first changes these amounts: B Navy ⅞ yd (¾ yd cutting first)."></p>
+
+Which ways can change an amount:
+
+| Way | Amounts |
+|---|---|
+| Triangle squares two at a time, hourglass squares, flying geese four at a time | The same squares as cutting the triangles first, so usually the same. A fabric sewn with several other fabrics can need one more square, because each pair of fabrics is cut in whole squares. |
+| Triangle squares eight at a time | Larger squares, which fit the fabric differently, so an amount can change. |
+| Triangle squares one at a time | Two squares for each triangle square, and the two cut-off triangles are thrown away. Always more. |
+| Flying geese, stitch and flip | A rectangle and two squares for each goose, and the trimmed-off corners are lost. Usually more. |
+| Corners sewn on | Whole squares in place of triangles. Usually more. |
+| *Sew first, trim to size* | Every square a little bigger. Often more. |
+
+For example, Churn Dash needs Cream 1 yd and Navy ¾ yd cutting first. Sewn first two or eight at a time, it needs the same. Eight at a time and trimmed to size, Navy needs ⅞ yd. One at a time, it needs Cream 1¼ yd and Navy 1 yd; trimmed to size, Cream 1¼ yd and Navy 1⅛ yd. Sawtooth Star's flying geese by stitch and flip need Cream 1⅛ yd and Navy 1¼ yd (⅞ yd each cutting first).
+
+NEEDED and *To buy* always follow the choice you made, so they already include any change. [[How much fabric to get]] says what NEEDED, HAVE and BUY mean.
+
+## What is still cut first
+
+Some triangles cannot be sewn first. They stay in their rows, cut from squares as before, and the *Sew first* section says how many and why:
+
+> 1 triangle is still cut from a square: it has no partner to sew first with.
+
+| The guide says | What it means |
+|---|---|
+| *has no partner to sew first with* | No triangle fits with it. It may have no triangle beside it, or the one beside it is the same fabric. Hourglass squares of four fabrics, and flying geese whose side triangles are in two fabrics, are counted here too. |
+| *has no fabric yet* | Give it a fabric, and the guide looks again. |
+| *is a triangle to trim* | Its size is not a ruler size, so it is cut from a square a little large and trimmed after sewing. The setting triangles of an on-point quilt are the usual case. See [Setting triangles](https://github.com/ddeback/QuiltPlanner/wiki/Every-part-of-the-cutting-guide#setting-triangles). |
+
+The line is there so no triangle is left out: those triangles are still in a triangle row, such as *1 triangle from 1 square 4⅞″*, while the rest are sewn first. A triangle with no partner is often a gap in the drawing or a piece in the wrong fabric, so check it before you cut.
+
+When the guide finds nothing to sew first, the section says *Nothing in this quilt is sewn first.*
+
 ## The ways of sewing
 
 The drawings below go with the guide's steps: the number under each drawing is the step it shows. A grey or white dashed line is the line you draw. Red dashes are seams. The steps quoted are the guide's own, at a ¼″ seam allowance; your quilt's sizes and fabrics will differ.
+
+### Words the steps use
+
+- *Right sides together*: the printed sides of the two pieces face each other.
+- *Press open*: open the piece out along the seam and press it flat.
 
 ### Triangle squares, two at a time
 
@@ -78,7 +144,7 @@ The squares are the same size as cutting the triangles first.
 
 <p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sew-eight-at-a-time.png" width="880" alt="Drawings of the steps. 1: a large cream square on a navy square. 2: both diagonal lines drawn. 3: a red seam on each side of both lines. 4: the square cut into four smaller squares, each with one line and its seams. 4: eight squares, each half cream and half navy."></p>
 
-Choose **Eight at a time** under **Triangle squares**. From Churn Dash:
+Choose *Eight at a time* under **Triangle squares**. From Churn Dash:
 
 > **36 triangle squares from A Cream and B Navy, eight at a time (finish 4″)**
 > 1. Put each A Cream 9¾″ square on a B Navy 9¾″ square, right sides together.
@@ -94,7 +160,7 @@ Each pair makes 8, so the last pair can make more than the quilt needs. The guid
 
 <p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sew-one-at-a-time.png" width="880" alt="Drawings of the steps. 1: a cream square on a navy square. 2: a dashed line drawn from corner to corner on the cream square, with a red seam on it. 3: the squares cut just past the seam on one side, the two cut-off triangles set aside. 3: one square, half cream and half navy."></p>
 
-Choose **One at a time** under **Triangle squares**. From Churn Dash:
+Choose *One at a time* under **Triangle squares**. From Churn Dash:
 
 > **36 triangle squares from A Cream and B Navy, one at a time (finish 4″)**
 > 1. Put each A Cream 4½″ square on a B Navy 4½″ square, right sides together.
@@ -103,7 +169,7 @@ Choose **One at a time** under **Triangle squares**. From Churn Dash:
 >
 > 36 pairs make 36 triangle squares.
 
-Each pair makes one, so there is never a spare. It takes the most fabric of the three ways, because the two cut-off triangles are thrown away: Churn Dash needs Cream 2⅛ yd and Navy 1 yd, against 2 yd and ¾ yd cutting first. It suits a quilt that needs only a few triangle squares, or a print that must point one way. With a print that must point one way, fold the top square back along the line before you sew and check that it points the way you want.
+Each pair makes one, so there is never a spare. It takes the most fabric of the three ways, because the two cut-off triangles are thrown away: Churn Dash needs Cream 1¼ yd and Navy 1 yd, against 1 yd and ¾ yd cutting first. It suits a quilt that needs only a few triangle squares, or a print that must point one way. With a print that must point one way, fold the top square back along the line before you sew and check that it points the way you want.
 
 ### Hourglass squares
 
@@ -157,7 +223,7 @@ The squares are the same as cutting the triangles first: one large square and fo
 
 <p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sew-geese-stitch-and-flip.png" width="880" alt="Drawings of the steps. 1: a navy square with a line drawn from corner to corner. 2: the square on the left end of a cream rectangle, sewn on the line. 3: the corner trimmed and a navy triangle pressed open at the top left. 4: a second navy square on the right end, sewn on its line. 4: a flying goose, a cream triangle with a navy triangle at each top corner."></p>
 
-Choose **Stitch and flip** under **Flying geese**. From Sawtooth Star:
+Choose *Stitch and flip* under **Flying geese**. From Sawtooth Star:
 
 > **36 flying geese, A Cream with side triangles of B Navy, stitch and flip (finish 6″ × 3″)**
 > 1. Draw a line from corner to corner on the back of each B Navy 3½″ square.
@@ -189,7 +255,9 @@ Trim and press each corner before you sew the next. Where two corner squares ove
 
 <p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sew-trim-to-size.png" width="880" alt="Two drawings for step 4. Left: a sewn triangle square a little too big, with the outline of a ruler on it and the ruler's diagonal line on the seam. Right: the same square trimmed to the ruler's outline."></p>
 
-Choose **Sew first, trim to size** and the guide cuts each square a little bigger, so each piece it makes has at least ⅛″ to trim. Then the last step says what to trim to. Trimming after sewing makes each piece easier to get exact. For Churn Dash the squares are 5″ in place of 4⅞″:
+In the drawing, the gold outline is the ruler, and its gold dashed line is the ruler's 45° line.
+
+Choose *Sew first, trim to size* and the guide cuts each square a little bigger, so each piece it makes has at least ⅛″ to trim. Then the last step says what to trim to. Trimming after sewing makes each piece easier to get exact. For Churn Dash the squares are 5″ in place of 4⅞″:
 
 > 4. Cut on the line and press open: 2 triangle squares. Trim each to 4½″, with the ruler's 45° line on the seam.
 
@@ -207,37 +275,4 @@ Stitch and flip and corners sewn on are cut the same either way: you already tri
 
 The bigger squares can take more fabric. The guide says when they do.
 
-## What is still cut first
-
-Some triangles cannot be sewn first. They stay in their rows, cut from squares as before, and the Sew first section says how many and why:
-
-> 1 triangle is still cut from a square: it has no partner to sew first with.
-
-| The guide says | What it means |
-|---|---|
-| *has no partner to sew first with* | No triangle fits with it. It may have no triangle beside it, or the one beside it is the same fabric. Hourglass squares of four fabrics, and flying geese whose side triangles are in two fabrics, are counted here too. |
-| *has no fabric yet* | Give it a fabric, and the guide looks again. |
-| *is a triangle to trim* | Its size is not a ruler size, so it is cut from a square a little large and trimmed after sewing. The setting triangles of an on-point quilt are the usual case. See [[The cutting guide]]. |
-
-The line is there so no triangle is left out: those triangles are still in a triangle row, such as *1 triangle from 1 square 4⅞″*, while the rest are sewn first. A triangle with no partner is often a gap in the drawing or a piece in the wrong fabric, so check it before you cut.
-
-When the guide finds nothing to sew first, the section says *Nothing in this quilt is sewn first.*
-
-## Fabric amounts
-
-The first line of the Sew first section says whether sewing first changes how much fabric to get:
-
-> The fabric amounts are the same as cutting the triangles first.
-
-or, for example:
-
-> Sewing first changes these amounts: B Navy ⅞ yd (¾ yd cutting first).
-
-[[How much fabric to get]] says which ways change an amount.
-
-## Also
-
-- **The side panel.** Select a piece that is sewn first and the panel on the right says what it is sewn from: *Sewn first: a 4⅞″ square of Cream with one of Navy makes 2 triangle squares. Each triangle square finishes 4″ once the ¼″ seams are sewn.* The panel's heading above it gives the size of the one triangle you selected.
-- **Ticks.** Rows sewn first have their own tick boxes. Ticks on the rows you had while cutting first are kept, and come back when you choose *Cut from squares* again.
-
-See also [[The cutting guide]] and [[Quilting words]].
+See also [[Every part of the cutting guide]], [[How much fabric to get]] and [[Quilting words]].

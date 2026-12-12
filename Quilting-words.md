@@ -1,4 +1,4 @@
-The words Quilt Designer uses, in plain terms. Words in the app come first; fabric and cutting words follow.
+The words Quilt Designer uses, in plain terms. Words in the app come first; fabric and cutting words follow. The Tips dialog in the app (the **?** button) shows a shorter list of these words.
 
 ## In the app
 
@@ -6,11 +6,13 @@ The words Quilt Designer uses, in plain terms. Words in the app come first; fabr
 |---|---|
 | **Quilt** | The whole design: the canvas, the pieces on it, and the shapes and fabrics they use. |
 | **Canvas** | The rectangle the quilt is drawn in. Its width and height are the finished size of the quilt top. |
-| **Shape** | An outline in the library, with no place and no fabric yet. |
+| **Shape** | An outline in the library, with no place and no fabric yet. Border strips, sashing strips, cornerstones, plain blocks and setting triangles are cut from shapes the app works out from their sizes, and those stay out of the library. Unlink gives the pieces it frees shapes in the library, adding any they lack. |
 | **Piece** | One shape placed on the quilt, with a position, a rotation and a fabric. |
 | **Fabric** | A solid colour, or a print made from your photo. |
-| **Layout** | Where the pieces are, what shape they have, and which form linked blocks. Fabrics are not part of the layout. |
+| **Layout** | Where the pieces are, what shape they have, which pieces make blocks, the sashing and borders, and the size of the quilt. Fabrics are not part of the layout. |
 | **Lock** | Stops the layout changing. Fabrics can still be changed. |
+| **Change** | Opens the box that laid a border, the sashing or a grid of linked blocks again, filled in, to change it as a whole: **Change border…**, **Change sashing…** or **Change blocks…**. See [Change a border or the sashing](https://github.com/ddeback/QuiltPlanner/wiki/Borders-and-sashing#change-a-border-or-the-sashing) and [Change blocks](https://github.com/ddeback/QuiltPlanner/wiki/Linked-blocks#change-blocks). |
+| **Unlink** | Turns linked blocks back into plain pieces where they lie, so each can be changed on its own. A block unlinked from a grid that stays keeps its place in the grid and moves with it. Unlinking a whole grid, or its sashing, turns everything the grid lays (blocks, plain blocks, setting triangles and sashing) into plain pieces. Unlinking a border does the same to that border and every border inside it; the borders outside stay borders. Nothing moves and no fabric changes. |
 | **Sample quilt** | A ready-made quilt to explore before you draw your own. |
 | **Quilt file** | A file ending in `.quilt` that holds a whole quilt. You save it, keep it and open it again. |
 | **Saved quilt** | The copy your browser keeps by itself, so the quilt is there next time. |
@@ -33,12 +35,16 @@ The words Quilt Designer uses, in plain terms. Words in the app come first; fabr
 | Word | What it means |
 |---|---|
 | **Block** | A rectangle of pieces repeated across a quilt, such as one Nine Patch. |
-| **Linked block** | A block laid many times from one drawing: a change to a piece of one (its fabric, place, turn, size, or deleting it) changes that piece in all. Unlink a block to change it on its own. See [Repeat a block](https://github.com/ddeback/QuiltPlanner/wiki/Lay-out-your-quilt#repeat-a-block). |
-| **On point** | Blocks turned so their corners point up, down and to the sides, with setting triangles filling the edges. See [Set blocks on point](https://github.com/ddeback/QuiltPlanner/wiki/Lay-out-your-quilt#set-blocks-on-point). |
-| **Setting triangle** | A triangle that fills the edge of an on-point quilt. The side ones are cut from a square twice on the diagonal, the corner ones once, so the straight grain lies along the quilt's edge. See [Setting triangles](https://github.com/ddeback/QuiltPlanner/wiki/Read-the-cutting-guide#setting-triangles). |
+| **Four-patch** | A square made of four smaller squares, two across and two down. |
+| **Linked block** | A block laid many times from one drawing: a change to a piece of one (its fabric, place, turn, size, or deleting it) changes that piece in all. Unlink a block to change it on its own. See [[Linked blocks]]. |
+| **Grid** | Blocks laid across and down as one, with the plain blocks, setting triangles and sashing laid among them. A grid moves as a whole: click **Select the whole grid**, then drag. Not the dotted grid on the canvas that pieces snap to. |
+| **Plain block** | A block of one fabric, the size of the linked blocks it lies among, laid between them when the **Layout** of **Repeat as a block** is *Alternate with plain blocks*. It stays where its grid lays it; **Change blocks** gives every plain block of the grid one fabric. |
+| **Plain piece** | A piece that stands on its own: move, turn, resize or delete it without changing any other piece. Unlink turns blocks, sashing and borders into plain pieces. |
+| **On point** | Blocks turned so their corners point up, down and to the sides, with setting triangles filling the edges. See [Set blocks on point](https://github.com/ddeback/QuiltPlanner/wiki/Linked-blocks#set-blocks-on-point). |
+| **Setting triangle** | A triangle that fills the edge of an on-point quilt. The side ones are cut from a square twice on the diagonal, the corner ones once, so the straight grain lies along the quilt's edge. See [Setting triangles](https://github.com/ddeback/QuiltPlanner/wiki/Every-part-of-the-cutting-guide#setting-triangles). |
 | **Sashing** | Strips of fabric between blocks. |
 | **Cornerstone** | A square where two sashing strips cross. |
-| **Border** | Strips of one fabric added round the outside of the quilt. |
+| **Border** | Four strips round the edge of the quilt: the sides first, then the top and bottom. Each new border goes round the ones already there. A border has one fabric, and each strip can take one of its own. |
 | **Butted corners** | Border corners where each strip ends square against the next. The cutting guide counts borders this way. |
 | **Mitred corners** | Border corners joined with a 45° seam, like a picture frame. They take more fabric than butted corners. |
 | **Backing** | The fabric on the back of the quilt. |
@@ -51,7 +57,7 @@ The words Quilt Designer uses, in plain terms. Words in the app come first; fabr
 |---|---|
 | **Half-square triangle** | A square cut once from corner to corner makes two. Two of them sewn together make a square again. |
 | **Quarter-square triangle** | A square cut twice from corner to corner makes four. |
-| **Flying geese** | One large triangle with a small triangle on each side, together twice as wide as tall. The app's **Flying geese** shape is the large triangle only; add half-square triangles for the small ones. |
+| **Flying geese** | A rectangle twice as wide as it is tall, made of one large triangle with a small side triangle at each end: one is a flying goose, several are flying geese. The app's **Flying geese** shape is the large triangle only; add half-square triangles for the small ones. |
 | **Diamond** | Four equal sides. The app sets a diamond by a side and its sharp angle (30°, 45° or 60°), or by its width and height. |
 | **Half diamond** | A 60° diamond cut in two along its long diagonal. |
 | **Quarter diamond** | Half of a half diamond. |
@@ -71,7 +77,7 @@ The words Quilt Designer uses, in plain terms. Words in the app come first; fabr
 
 | Words | What they mean |
 |---|---|
-| **cut with a template** | The guide has no ruler cut for this shape. Print templates prints it at full size: cut round the solid line. The row gives the size of patch it fits. See [Print templates](https://github.com/ddeback/QuiltPlanner/wiki/The-cutting-guide#print-templates). |
+| **cut with a template** | The guide has no ruler cut for this shape. Print templates prints it at full size: cut round the solid line. The row gives the size of patch it fits. See [Print templates](https://github.com/ddeback/QuiltPlanner/wiki/Templates#print-templates). |
 | **cut large and trim after sewing** | A triangle cut from a square made a little big on purpose, because its size is not on the ruler. Sew it in, then trim ¼″ outside the seam points. The finished and exact sizes in the row are marked *about*. |
 | **cut a little large** | A half diamond whose strip was rounded up to the ruler. Match the wide corners; the extra is on the long edge. |
 | **reversed** | The mirror image of the first row of this shape, usually the row above. For a template, turn it over; for a strip, the row says which way to lean the cut. |

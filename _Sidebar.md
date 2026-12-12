@@ -12,15 +12,24 @@
 
 **Look it up**
 
-- [[The cutting guide]]
-- [[Sew first]]
-- [[How much fabric to get]]
-- [[Fat quarters and precuts]]
+*Designing*
+
 - [[Shapes]]
+- [[Linked blocks]]
 - [[Borders and sashing]]
 - [[Importing a pattern]]
+
+*Cutting*
+
+- [[Every part of the cutting guide]]
+- [[Sew first]]
+- [[Templates]]
+- [[How much fabric to get]]
+- [[Fat quarters and precuts]]
+
+*Keeping your work*
+
 - [[Saving and moving a quilt]]
-- [[Printing and exporting]]
 - [[On a phone or tablet]]
 
 **Help**

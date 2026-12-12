@@ -13,14 +13,14 @@ The quilt appears on the canvas, with a note above it: *Churn Dash added. To mak
 - **Left:** the **Shapes** you can add and the **Fabrics** you can use. The two buttons at the top switch between them.
 - **Middle:** the canvas, with your quilt on it. Its finished size is written above the top left corner.
 - **Right:** the **Quilt** panel, with the quilt's size and the tools for the whole quilt. When you select a piece, this panel shows that piece instead.
-- **Top:** undo and redo, **New quilt**, **Open quilt file**, **Save quilt file**, **Import pattern**, **Print**, **Cutting guide** and **Export**.
-- **Bottom:** zoom, fit to screen, the grid, snapping, the black-and-white view, and the lock.
+- **Top:** the quilt's name, at the left (*Churn Dash* now; *Untitled quilt* on a new quilt). Click it to rename the quilt: the name goes on the cutting guide and on the files you save. Then small icons for undo and redo, **New quilt** (a page with a plus), **Open quilt file** (a folder), **Save quilt file** (a disk) and **Tips & shortcuts** (a **?**). The icons have no words: point at one to see its name. Then the buttons **Import pattern**, **Print**, **Cutting guide** and **Export**.
+- **Bottom:** zoom, fit to screen, the dotted grid, snapping, the black-and-white view (see [[Choose your fabrics]]), and the lock.
 
-**See it in black and white.** Press **B**, or the half-filled circle at the bottom, to draw the quilt in greys. If the pattern fades, its fabrics are too close in value: see [[Quilting words]]. Press it again to bring the colours back.
+**Tips & shortcuts** lists the main shortcuts, explains the [[Quilting words]] the app uses, and links back to this handbook. On a phone it is **Tips**, in the **⋯** menu.
 
 ## The eight sample quilts
 
-They run from easiest to hardest. Every one has real sizes, so the cutting guide works on it.
+They run from easiest to hardest. Every one has real sizes, so the cutting guide works on it. None has a border or sashing: add your own with [[Borders and sashing]].
 
 | Sample | Finished size | What the app says about it |
 |---|---|---|
@@ -28,9 +28,9 @@ They run from easiest to hardest. Every one has real sizes, so the cutting guide
 | Nine Patch | 36″ × 48″ | Squares only: nine make a block. |
 | Rail Fence | 36″ × 48″ | Strips only, and no seams to match between blocks. |
 | Log Cabin | 36″ × 48″ | Strips sewn round a square: nothing to match. |
-| Churn Dash | 44″ × 44″ | Adds triangles: two triangles make a square. |
-| Sawtooth Star | 44″ × 44″ | Adds flying geese: one big triangle with two small ones. |
-| Ohio Star | 44″ × 44″ | Harder: four triangles meet in the middle of a square. |
+| Churn Dash | 36″ × 36″ | Adds triangles: two triangles make a square. |
+| Sawtooth Star | 36″ × 36″ | Adds flying geese: one big triangle with two small ones. |
+| Ohio Star | 36″ × 36″ | Harder: four triangles meet in the middle of a square. |
 | Tumbling Blocks | about 34⅝″ × 36″ | Hard, not a first quilt: three seams meet at a point. |
 
 **Pick a sample quilt** shows only while the quilt is empty. To see it again, start a **New quilt**. That clears the quilt you have open, so save a quilt file first.

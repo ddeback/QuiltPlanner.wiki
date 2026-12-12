@@ -8,7 +8,7 @@ On a phone the side panels become sheets that slide up from the bottom. A tablet
 
 - **Shapes**, **Fabrics** and **Quilt** along the bottom open them. The third reads **Piece** while a piece is selected.
 - **⋯** at the top right holds **Import pattern**, **New quilt**, **Open quilt file**, **Save quilt file**, **Print**, **Cutting guide** and **Tips**. Undo, redo and **Export** stay at the top.
-- The buttons at the right of the canvas fit the quilt to the screen, show the grid, turn snapping on and off, and lock the layout.
+- The buttons at the right of the canvas fit the quilt to the screen, show the dotted grid, turn snapping on and off, show the black-and-white view, and lock the layout.
 
 ## Touch
 
@@ -18,7 +18,7 @@ On a phone the side panels become sheets that slide up from the bottom. A tablet
 | Move around the quilt | Drag empty space |
 | Zoom | Pinch |
 | Rotate, mirror, duplicate or delete | On a phone, use the bar that appears at the bottom of the canvas. On a wider tablet, use the buttons in the panel on the right. |
-| Select several pieces | On a phone, tap **Select several** on that bar (the dotted square with a tick), then tap each piece |
+| Select several pieces | On a phone, tap **Select several** on that bar (the dotted square with a tick), then tap each piece. A wider tablet has no such button, and a finger dragged over empty space moves the view instead of drawing a box. To pick every piece of one fabric, select one of them and tap **Select every piece in this fabric** in the panel on the right. |
 | Draw a shape | Touch, slide to aim, and lift to place each corner |
 | Give pieces a fabric | Select them, then tap a fabric |
 
@@ -26,4 +26,4 @@ On a phone the side panels become sheets that slide up from the bottom. A tablet
 
 Open [Quilt Designer](https://ddeback.github.io/QuiltPlanner/) in your browser and choose *Add to Home Screen* (on some browsers, *Install*). After the app has been opened once from the web, it works without a connection.
 
-Your quilts are saved on the phone or tablet itself. To carry one to another device, see [[Saving and moving a quilt]].
+Your quilt is saved on the phone or tablet itself. To carry one to another device, see [[Saving and moving a quilt]].
