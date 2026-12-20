@@ -44,9 +44,11 @@ Press <kbd>B</kbd>, or click the half-filled circle at the bottom, to draw the q
 
 ## Say how you will buy it
 
-<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/fabric-dialog.png" width="380" alt="The Edit fabric box: a name, a colour, and Bought as, set to By the yard."></p>
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/fabric-dialog.png" width="380" alt="The Edit fabric box: a name, a colour, Bought as set to By the yard, and the Directional print tick box."></p>
 
 Click the pencil on a fabric, set **Bought as** to *By the yard*, *Fat quarters (18″ × 21″)*, *Charm pack (5″ squares)*, *Layer cake (10″ squares)* or *Jelly roll (2½″ strips)*, and click **Save**. The cutting guide then counts that fabric the way you buy it. See [[Fat quarters and precuts]].
+
+For prints with a clear up and down (such as stripes, animals or text), tick **Directional print (keep upright — don’t rotate cuts 90°)**. The cutting guide and printed templates keep those cuts upright on the fabric.
 
 ## Borders, sashing and plain blocks
 

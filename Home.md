@@ -1,3 +1,5 @@
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/logo.png" width="64" height="64" alt="Quilt Designer logo"></p>
+
 **Quilt Designer** lets you design a quilt in your browser: arrange shapes, try your own fabrics at true scale, and get a cutting guide that says what to cut and how much fabric to get. Nothing is uploaded; your quilts stay on your device.
 
 **[Open Quilt Designer](https://ddeback.github.io/QuiltPlanner/)** · No account, nothing to install.
@@ -6,7 +8,7 @@ All measurements are in inches. The sizes you type are *finished* sizes; the cut
 
 New to Quilt Designer? Follow the five steps below. Know your way round it? Jump to [Look it up](#look-it-up).
 
-<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sample-strip.png" width="880" alt="The eight sample quilts in a row: Patchwork squares, Nine Patch, Rail Fence, Log Cabin, Churn Dash, Sawtooth Star, Ohio Star and Tumbling Blocks."></p>
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/sample-strip.png" width="880" alt="The thirteen sample quilts in a row: Patchwork squares, Nine Patch, Rail Fence, Log Cabin, Half Log Cabin, Pinwheel, Churn Dash, Sawtooth Star, Hunter's Star, Ohio Star, Card Trick, Irish Chain On Point and Tumbling Blocks."></p>
 
 ## New here?
 

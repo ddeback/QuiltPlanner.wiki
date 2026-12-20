@@ -8,11 +8,12 @@ The sizes you type are finished sizes. `2.5`, `2 1/2` and `2½` all work. A bord
 
 ## Add a border
 
-<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/border.png" width="380" alt="The Add a border box: a finished border width, a fabric, and a note on cutting the strips and on the corners."></p>
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/border.png" width="380" alt="The Add a border box: a finished border width, a fabric, a Mitred corners (45°) tick box, and a note on cutting the strips and on the corners."></p>
 
 1. Click **Add a border**.
 2. Type the **Finished border width** and choose a **Fabric**.
-3. Click **Add border**.
+3. Tick **Mitred corners (45°)** if you want 45° diagonal seams at the corners instead of straight butted corners.
+4. Click **Add border**.
 
 Four strips go round the edge of the quilt, sides first, then top and bottom. The quilt grows by twice the border width each way. On a quilt with a border, the **Finished size** at the top of the panel is the size with the borders: see [Set the size of the quilt](https://github.com/ddeback/QuiltPlanner/wiki/Lay-out-your-quilt#set-the-size-of-the-quilt).
 
@@ -20,7 +21,7 @@ Add another border and it goes round the first. The message under the boxes says
 
 Cut your real border strips last. Measure the sewn top through the middle and cut to that length. The cutting guide lists the length as drawn.
 
-The corners are butted: each strip ends square against the next. To mitre them instead (a 45° seam at each corner), cut every strip as long as its side of the quilt plus twice the border's width, plus 3″, and buy for that extra length. When a border strip is longer than your fabric is wide, the cutting guide says the same under its table, as *as long as that border's outer edge, plus 3″*. See [[Quilting words]] for butted and mitred corners.
+By default the corners are butted: each strip ends square against the next. Tick **Mitred corners (45°)** to draw 45° mitred corners and have the cutting guide size the longer strips automatically (each strip is as long as its side of the quilt plus twice the border's width, plus 3″). See [[Quilting words]] for butted and mitred corners.
 
 ## Add sashing
 
@@ -49,7 +50,7 @@ To change one, select one of its strips. The **Border** section in the panel on 
 
 The box that made it opens again, titled **Change border** or **Change sashing**, with the border's or sashing's own settings filled in. The message under the boxes reads *No change yet* until you change something, then says what to cut and the new size of the quilt, such as *Cut strips 3½″ wide. The quilt becomes 33″ × 33″.* Click **Apply**. One <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes it.
 
-- **Change border** changes the border's width and fabric.
+- **Change border** changes the border's width, fabric and whether its corners are mitred (**Mitred corners (45°)**).
 - **Change sashing** changes the sashing's width and fabric, and its **Cornerstones** and their fabric.
 
 Changing only the width keeps every strip's fabric. A fabric chosen here goes to every strip: see [Fabric for a border, the sashing or plain blocks](#fabric-for-a-border-the-sashing-or-plain-blocks).

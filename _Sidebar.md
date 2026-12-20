@@ -1,3 +1,5 @@
+<p><img src="https://raw.githubusercontent.com/wiki/ddeback/QuiltPlanner/images/logo.png" width="44" height="44" alt="Quilt Designer logo"></p>
+
 **[Open Quilt Designer](https://ddeback.github.io/QuiltPlanner/)**
 
 **[[Home]]**
